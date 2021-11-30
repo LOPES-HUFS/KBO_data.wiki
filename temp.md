@@ -68,9 +68,9 @@ def changing_naver_pitchers_csv_to_json(pitchers_list, pitchers_patch):
 
 ```python
 def pitchers_data():
-    temp = fix.changing_naver_pitchers_col_name(home_pitchers)
-    temp = fix.changing_naver_pitchers_txt_to_csv(temp)
-    temp = fix.changing_naver_pitchers_csv_to_json(temp, home_pitchers_patch)
+    temp = changing_naver_pitchers_col_name(home_pitchers)
+    temp = changing_naver_pitchers_txt_to_csv(temp)
+    temp = changing_naver_pitchers_csv_to_json(temp, home_pitchers_patch)
     print(temp)
 ```
 
